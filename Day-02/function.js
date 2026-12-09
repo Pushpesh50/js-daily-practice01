@@ -10,12 +10,26 @@
 
 // user()
 
-const user = {
-    userName: "Hari",
-    city: "Zanzamer",
-    phoneNo:9601296013,
+// const user = {
+//     userName: "Hari",
+//     city: "Zanzamer",
+//     phoneNo:9601296013,
 
-    welcome: () => {console.log(`${this.userName}, Welcome Website`)}
+//     welcome: () => {console.log(`${this.userName}, Welcome Website`)}
+// }
+
+// user.welcome()
+
+
+// rest Parameters..
+
+function sum(...numbers){
+
+    let result = 0;
+    for(let number of numbers){
+        result += number;
+    }
+    return result;
 }
 
-user.welcome()
+console.log(sum(1,2,3,4,5));
