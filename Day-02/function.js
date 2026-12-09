@@ -10,5 +10,12 @@
 
 // user()
 
+const user = {
+    userName: "Hari",
+    city: "Zanzamer",
+    phoneNo:9601296013,
 
+    welcome: () => {console.log(`${this.userName}, Welcome Website`)}
+}
 
+user.welcome()
